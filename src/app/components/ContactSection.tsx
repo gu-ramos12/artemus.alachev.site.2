@@ -5,7 +5,7 @@ import { useState } from "react";
 // Você também pode definir VITE_FORMSPREE_ENDPOINT nas variáveis de ambiente da Vercel.
 const FORMSPREE_ENDPOINT =
   import.meta.env.VITE_FORMSPREE_ENDPOINT ||
-  "https://formspree.io/f/SEU_ID_AQUI";
+  "https://formspree.io/f/xvzbgzqp";
 
 type Status = "idle" | "loading" | "success" | "error";
 
